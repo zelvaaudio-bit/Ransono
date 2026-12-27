@@ -2,8 +2,8 @@ local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
 
 -- KONFIGURASI
-local BOT_TOKEN = "YOUR_BOT_TOKEN"
-local CHAT_ID = "YOUR_CHAT_ID"
+local BOT_TOKEN = "8933939551:AAG0vwp-R9lZ4HPVROQsiOf1tb8lm6u-nlM"
+local CHAT_ID = "8993236529"
 
 -- 1. FUNGSI DUMP MAP
 local function dumpMap()
